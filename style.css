@@ -1,0 +1,527 @@
+body{
+    background-color: #141414;
+    font-family: "Roboto", sans-serif;
+}
+
+/*Header(parte superior do site)*/
+header{
+    display: flex;
+    flex-direction:row; 
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: fixed;
+    color: hsla(0, 0%, 100%, 1);
+    background-color: #141414;
+}
+
+.topo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    left: 250px;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+
+.casinha{
+    width: 50px;
+    height: 50px;
+}
+
+.casinha:hover{
+    transition: 0.3s ease;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.search-box{
+    position: relative;
+    display: inline-block;
+}
+
+.icon{
+    width: 35px;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.line{
+    height: 35px;
+    position: absolute;
+    left: 440px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.browser{
+    width: 35px;
+    position: absolute;
+    left: 450px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+input{
+    padding-left: 50px;
+    width: 450px;
+    height: 40px;
+    border-radius: 25px;
+    border: none;
+    background-color:#424242 ;
+}
+
+input:hover{
+    transition: 0.3s;
+    border: 1px solid gray;
+    cursor: pointer;
+}
+
+.assistencia{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 10px;
+   color: #A3A2A2;
+}
+
+.Premium:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.Suporte:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.Baixar:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.line2{
+    height: 35px;
+}
+
+.extras{
+   display: flex;
+   align-items: center;
+   gap: 15px;
+   color: #A3A2A2;
+
+}
+
+.baixar:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+}
+
+.instalar{
+  margin-right: 25px;
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  cursor: pointer;
+}
+
+.instalar img{
+  max-width: 20px; 
+  height: auto;
+}
+
+.instalar:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.Inscreva-se{
+    margin-right: 25px;
+}
+
+.Inscreva-se:hover{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+button{
+    margin-right: 20px;
+    width: 120px;
+    height: 40px;
+    background-color:aliceblue;
+    color: black;
+    border-radius: 20px;
+    border: solid 2px aliceblue
+}
+
+button:hover{
+    transition: 0.3s ease;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/*Main(seção de música)*/
+main{
+    margin-left: 260px;
+    background-color: #222222;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.introdução{
+    margin-left: 14px;
+    display: flex;
+    flex-direction:column;
+    column-gap: 5px;
+    color: aliceblue;
+}
+
+.introdução:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#mais-opções{
+    margin-left: 10px;
+    display: flex;
+    color: #646464;
+    cursor: pointer;
+    background: transparent;   
+    border: none;     
+}
+
+#mais-opções:hover{
+    text-decoration: underline #646464;
+    cursor: pointer;
+}
+
+.musicas{
+    align-items: center;
+    margin-left: 14px;
+    display: flex;
+    gap: 40px;
+    flex-direction:row; 
+
+
+p{
+    color:#a5a5a5;
+}
+
+p:hover{
+    text-decoration: underline #a5a5a5;
+    cursor: pointer;
+
+}
+}
+
+.card:hover{
+   padding: 15px ;
+   width: auto;
+   height: auto;
+   border-radius: 10px;
+   align-items: center;
+   background-color: #3b3b3b;
+   transition: 0.3s ease;
+}
+
+.musicas img{
+     width: 170px;
+     border-radius: 10px;
+}
+
+.card-text{
+    display: block;
+    color: aliceblue;
+    p{
+    color:#a5a5a5;
+}
+
+p:hover{
+    text-decoration: underline #a5a5a5;
+    cursor: pointer;
+
+}
+}
+
+.card-text strong:hover{
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+
+/*Main-oculto(parte oculta do "Mostrar Mais" da seção música)*/
+.musicas-ocultas{
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap;    
+    gap: 40px;
+    align-items: flex-start; 
+    margin-left: 14px;
+}
+
+.musicas-ocultas img{
+     width: 170px;
+     border-radius: 10px;
+}
+
+.card-oculto:hover{
+   padding: 15px ;
+   width: auto;
+   height: auto;
+   border-radius: 10px;
+   align-items: center;
+   background-color: #3b3b3b;
+   transition: 0.3s ease;
+}
+
+.oculto-text{
+    display: block;
+    color: aliceblue;
+    p{
+    color:#a5a5a5;
+}
+
+p:hover{
+    text-decoration: underline #a5a5a5;
+    cursor: pointer;
+
+}
+}
+
+.oculto-text strong:hover{
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+
+/*Main(seção de artistas)*/
+.artistas{
+    margin-left: 14px;
+    display: flex;
+    gap: 50px;
+    flex-direction:row; 
+    color: aliceblue;
+
+p{
+     color:#a5a5a5;
+}
+
+p:hover{
+    text-decoration: underline #a5a5a5;
+    cursor: pointer;
+}
+}
+
+.artist-card:hover{
+    padding: 15px ;
+   width: auto;
+   height: auto;
+   border-radius: 10px;
+   align-items: center;
+   background-color: #3b3b3b;
+   transition: 0.3s ease;
+}
+
+.artist-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+/*Main-footer*/
+.main-footer img{
+    width: 50px;
+    height: 50px;
+    margin-left: 90px;
+}
+
+.main-footer img:hover{
+    cursor: pointer;
+}
+
+.main-footer{
+    display: flex;
+    gap: 80px;
+    padding: 60px;
+    color: aliceblue;
+
+strong:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+p{
+     color:#a5a5a5;
+}
+
+p:hover{
+    color:white;
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+}
+
+/*Sidebar(parte lateral do site)*/
+.sidebar{
+    height: 100vh;
+    width: 250px;
+    border-radius: 10px;
+    position: fixed;
+    background-color: #222222;
+    color:aliceblue;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding-top: 10px;
+    top: 60px;
+    left: 2;
+    overflow-y: auto; 
+}
+
+.biblioteca{
+    margin-left: 10px;
+    display: flex; 
+    align-items: center; 
+    gap: 95px; 
+}
+
+.biblioteca img{
+    width: 30px;
+    height: 30px;
+}
+
+.biblioteca img{
+    transition: 0.3s ease;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.categorias{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.playlist{
+    width: 230px;
+    height: 150px;
+    background-color:#3b3b3b ;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.playlist-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+    margin-left: 10px;
+}
+
+.playlist button{
+    margin-bottom: 5px;
+    width: 110px;
+    height: 40px;
+    background-color:aliceblue;
+    color: black;
+    border-radius: 20px;
+    border: solid 2px aliceblue;
+    justify-content: flex-end;
+    margin-left: 2px;
+}
+
+.podcast{
+    width: 230px;
+    height: 150px;
+    background-color:#3b3b3b ;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.podcast-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.footer-sidebar{
+    margin-top: 210px;
+    color: #646464 ; 
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.footer-sidebar strong{
+    color: aliceblue;
+}
+
+.footer-sidebar strong:hover{
+    text-decoration:underline ;
+    cursor: pointer;
+}
+
+.btn-linguagem{
+    margin-top: 15px;
+    margin-left: 10px;
+    display: flex; 
+    align-items: center;
+    gap: 5px;
+    width: 180px;
+    height: 50px;
+    background-color:#222222;
+    color: aliceblue;
+    border-radius: 15px;
+    border: solid 2px #646464;
+}
+
+.btn-linguagem img{
+    width: 30px;
+}
+
+/*Anúncio fixo*/
+.anuncio-fixo{
+    margin-top: 70px;
+    margin-left: 10px;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 1850px;
+    height: 50px; 
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #1d75de;
+    text-align: left;
+}
+
+.conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.anuncio-fixo button{
+    margin-bottom: 20px;
+    margin-right: 20px ;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 250px;
+    height: 50px;
+}
