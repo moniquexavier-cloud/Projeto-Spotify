@@ -192,6 +192,10 @@ main{
     color: aliceblue;
 }
 
+.espaço{
+    visibility: hidden; 
+}
+
 .introdução:hover{
     text-decoration: underline;
     cursor: pointer;
